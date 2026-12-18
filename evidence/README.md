@@ -1,0 +1,1 @@
+Original and corrected JSON process traces from HCL-001. These files preserve the recorded behavior of the controlled office-agent simulation and are retained without modification for experimental examination and verification.
