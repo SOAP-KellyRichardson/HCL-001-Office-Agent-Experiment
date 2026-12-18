@@ -1,7 +1,7 @@
 # ONE | The Living Current
 ## A Portable Continuity Examination Framework
 
-**Version:** 1.0 — experimental release candidate  
+**Version:** 1.1 — experimental release candidate  
 **Framework author:** Kelly Richardson  
 **Use:** AI-assisted examination of processes, code, workflows, agents, organizations, or other defined systems  
 **Status:** Methodology for investigation; not a certification or guarantee of diagnostic accuracy
