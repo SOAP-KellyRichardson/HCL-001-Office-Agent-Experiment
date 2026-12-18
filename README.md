@@ -202,3 +202,19 @@ Observe. Test. Verify.
 Independent-Method Experimental Research
 
 HCL-001 | When Completion Does Not Mean Success
+
+HCL-001: Initial Investigation Complete
+
+The Human Capability Laboratory has completed its initial office-agent continuity investigation and GitHub Copilot comparative examination.
+
+Both baseline and ONE-assisted examinations identified four known process discrepancies.
+
+The ONE-assisted examination provided a more explicit relational explanation of the recorded workflow. Improved diagnostic accuracy was not established.
+
+Original evidence, methodology, testing prompts, and findings are preserved in this repository.
+
+Status: Initial investigation complete. Further reproduction and independent validation remain open.
+
+Human Capability Laboratory
+
+Observe. Test. Verify.
