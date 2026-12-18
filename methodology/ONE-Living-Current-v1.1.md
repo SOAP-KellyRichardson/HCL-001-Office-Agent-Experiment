@@ -15,6 +15,17 @@ The twelve laws are **interacting dimensions of one developing process**, not tw
 ## The Twelve Laws
 
 The following preserves the names and four movements of Kelly Richardson's original *ONE: The Living Current*. The brief operational interpretations make the framework usable for process examination.
+Structural Sequence and Continuity
+
+The twelve laws retain their established order and relationships within ONE's four movements.
+
+This order is foundational to the framework and must not be rearranged, renumbered, or treated as interchangeable.
+
+During an examination, evidence may reveal interactions involving several laws simultaneously or in a different observational order.
+
+Such observations do not change the underlying sequence of ONE.
+
+Apply the laws relationally while preserving their structural positions and the continuity of the complete framework.
 
 ### I. Foundation — The Trinity
 1. **Affirming:** The initiating impulse, intention, or purpose that gives the process direction.
