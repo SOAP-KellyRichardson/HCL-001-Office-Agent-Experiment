@@ -83,6 +83,23 @@ The same file can be reused with different subjects. An AI assistant's coherent 
 ## Attribution and Scope
 
 ONE and *The Living Current* are Kelly Richardson's framework, developed with intellectual inspiration from G. I. Gurdjieff and P. D. Ouspensky's Fourth Way writings. The operational guidance in this portable file is an experimental adaptation of the original framework, not a claim of formal scientific validation or third-party certification.
+ONE™ | The Living Current
+
+Framework Author: Kelly Richardson
+
+Copyright © Kelly Richardson
+
+Licensed under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
+
+Noncommercial sharing and adaptation are permitted with appropriate attribution.
+
+Commercial use requires separate authorization from the rights holder.
+
+Original publication: Open Science Framework (OSF).
+orcid
+https://orcid.org/0009-0004-1059-6490
+cos-shield
+https://osf.io/8fhpt/
 
 **Human Capability Laboratory**  
 *Observe. Test. Verify.*
